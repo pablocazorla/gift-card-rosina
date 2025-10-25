@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "Montserrat", system-ui, Avenir, Helvetica, Arial, sans-serif;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #111;
+  color: #fff;
+}
+
+.input {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  color: #fff;
+  background-color: #000;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+
+  &:focus {
+    outline: none;
+    opacity: 1;
+  }
+}
+.input-usernameInput {
+  font-style: italic;
+}
+
+.input-productInput,
+.input-dateInput {
+  font-weight: bold;
+}
+.input-dateInput {
+  width: fit-content;
+  left: 50%;
+  transform: translateX(-50%) translateY(-5px);
+  padding: 5px 10px;
+  background-color: #fff;
+  color: #000;
+  border-radius: 5px;
+}
