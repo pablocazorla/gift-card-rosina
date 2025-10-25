@@ -82,25 +82,16 @@ class Card {
     //
     this.usernameInput.addEventListener("change", (e) => {
       this.username = e.target.value;
+      this.saveStorage();
     });
     //
     this.productInput.addEventListener("change", (e) => {
       this.product = e.target.value;
+      this.saveStorage();
     });
     //
     this.dateInput.addEventListener("change", (e) => {
       this.date = e.target.value;
-    });
-    // storage
-    this.usernameInput.addEventListener("blur", (e) => {
-      this.saveStorage();
-    });
-    //
-    this.productInput.addEventListener("blur", (e) => {
-      this.saveStorage();
-    });
-    //
-    this.dateInput.addEventListener("blur", (e) => {
       this.saveStorage();
     });
   }
